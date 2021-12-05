@@ -1,8 +1,16 @@
 If you are not connected to ethernet within the Raj lab, you can follow these instructions to design FISH probes with the default masking steps performed on your local machine.
 
-You will first need to install bowtie (recommended version 0.12.7). Bowtie can be downloaded from [Sourceforge](https://sourceforge.net/projects/bowtie-bio/files/bowtie/) or from the Raj lab [Dropbox](https://www.dropbox.com/sh/6q1bnpl60r24byz/AAAGFIxAGV4PKK6qmk--8WDZa?dl=0). If needed, rename the downloaded folder to 'bowtie' (e.g. bowtie-0.12.7 -> bowtie). Next, move the folder one of these paths: /usr/bin/bowtie, $HOME/bowtie, $HOME/Dropbox (RajLab)/probeDesign/bowtie, or $HOME/Downloads/bowtie. Note, for members of the Raj lab, you may be able to simply sync and download probeDesign/bowtie to your local computer. 
+You will first need to install bowtie (recommended version 0.12.7). Bowtie can be downloaded from [Sourceforge](https://sourceforge.net/projects/bowtie-bio/files/bowtie/) or from the Raj lab [Dropbox](https://www.dropbox.com/sh/6q1bnpl60r24byz/AAAGFIxAGV4PKK6qmk--8WDZa?dl=0). If needed, rename the downloaded folder to 'bowtie' (e.g. bowtie-0.12.7 -> bowtie). Next, move the folder one of these paths: 
+*/usr/bin/bowtie
+* $HOME/bowtie
+* $HOME/Dropbox (RajLab)/probeDesign/bowtie 
+* $HOME/Downloads/bowtie
+Note, for members of the Raj lab, you may be able to simply sync and download probeDesign/bowtie to your local computer. 
 
-In the terminal on Mac, you can check the bowtie installation by typing: `$HOME/Dropbox (RajLab)/probeDesign/bowtie -h` 
+In the terminal on Mac, you can check the bowtie installation by typing: 
+```
+$HOME/Dropbox (RajLab)/probeDesign/bowtie -h
+```
 You should see:
 ```
 Usage: 
