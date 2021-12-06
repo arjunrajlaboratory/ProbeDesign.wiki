@@ -16,7 +16,7 @@ followed by a long list of options.
 The bowtie binary download from Dropbox includes several pre-indexed genomes & sequence databases. These include all the genomes & sequence databases on the Rajlab probe design server. If you downloaded bowtie from sourceforge, you may download the indexes from [Dropbox](https://www.dropbox.com/sh/81dpffus03h0ctu/AABt-TgJgIfoaWxqV--IijkMa?dl=0) and copy them to the indexes/ subdirectory within your bowtie folder. 
 
 You can now design RNA FISH probes remotely using findprobesLocal.m. FindprobesLocal.m accepts the same parameters as findprobesHD.m. For example, to design RNA FISH probes targeting the sequence in 'yourFastaFile.fa' type the following into your MATLAB command window:
-```
-
+```matlab
+>> findprobesLocal('path/to/yourFastaFile.fa')
 ```
 Additional example MATLAB commands with example fasta files and the expected output can be found [here](https://www.dropbox.com/sh/s52qbmt9we7iy02/AAD9nI0Pg6l0JISzGzmpD36oa?dl=0).
