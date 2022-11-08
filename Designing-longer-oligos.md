@@ -2,11 +2,16 @@ If you want to design longer oligos, you will need to adjust some parameters. Th
 
 Here's an example for 40mers:
 
-`findprobesHD('mKit_promoter.txt', 96, 'outfilename', ...`
-`'mKit_promoter_96oligos_40mer_targetGFE60_thermoDNA', 'species', 'mouse', 'oligolength', 40, ...`
-`'allowableGibbsFE', [-100, 0], 'targetGibbsFE',-60, 'thermoparams','DNA');`
+```
+findprobesHD('mKit_promoter.txt', 96, 'outfilename', ...
+'mKit_promoter_96oligos_40mer_targetGFE60_thermoDNA', 'species', 'mouse', 'oligolength', 40, ...
+'allowableGibbsFE', [-100, 0], 'targetGibbsFE',-60, 'thermoparams','DNA');
+```
 
 And here's one for 30mers:
-`findprobesHD('CPS1_intron_shortest.txt', 96, 'outfilename', ...`
-`'CPS1_intron_shortest_30mer_target-40', 'species', 'human', 'oligolength', 30, ...`
-`'allowableGibbsFE', [-50, -30], 'targetGibbsFE', -40);`
+
+```
+findprobesHD('CPS1_intron_shortest.txt', 96, 'outfilename', ...
+'CPS1_intron_shortest_30mer_target-40', 'species', 'human', 'oligolength', 30, ...
+'allowableGibbsFE', [-50, -30], 'targetGibbsFE', -40);
+```
